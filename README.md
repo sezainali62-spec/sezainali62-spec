@@ -1,16 +1,14 @@
-## Hi there 👋
+# Sezain Ali Riza
 
-<!--
-**sezainali62-spec/sezainali62-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **Billio**, a 3D marketplace for outdoor advertising in India. Every billboard on one map, with its own photograph, size and rate, and a hold on the dates instead of a missed phone call. Live at [billioads.online](https://billioads.online).
 
-Here are some ideas to get you started:
+I sell outdoor media at **Rampage Advertising** in Srinagar: hoardings, digital screens and cycle station panels, to brands across north India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I am working on
+
+- [billio](https://github.com/sezainali62-spec/billio): the site, the 3D map and the inventory behind it. 325 sites today, 97 of them our own.
+- The next step is the one that matters: the first campaign booked and paid through the site, rather than over the phone.
+
+### Where to find the product
+
+[billioads.online](https://billioads.online) for the landing page, [billioads.online/portal](https://billioads.online/portal/) for the map.
